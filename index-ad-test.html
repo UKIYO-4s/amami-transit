@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- SEO Meta Tags -->
+    <title>奄美空港→加計呂麻島 乗り換え案内｜バス・フェリー時刻表検索【英語対応】</title>
+    <meta name="description" content="奄美空港から加計呂麻島まで、バス・フェリーの最適な乗り換えルートを瞬時に検索。始発・最終便も簡単検索。日本語・英語対応。しまバス1日乗車券の購入方法も詳しく解説。世界一わかりやすい奄美大島・加計呂麻島アクセスガイド。">
+    <meta name="keywords" content="奄美空港, 加計呂麻島, 乗り換え, バス, フェリー, 時刻表, アクセス, 奄美大島, しまバス, 瀬戸内町, 古仁屋港, 生間港, 1日乗車券, Amami Airport, Kakeroma Island, Transit Guide">
+    <meta name="author" content="Mocca Group">
+    <link rel="canonical" href="https://kakeromamocca.com/transit/">
+
+    <!-- Open Graph Tags (Facebook, LINE等) -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://kakeromamocca.com/transit/">
+    <meta property="og:title" content="奄美空港→加計呂麻島 乗り換え案内｜バス・フェリー時刻表検索">
+    <meta property="og:description" content="奄美空港から加計呂麻島まで、バス・フェリーの最適な乗り換えルートを瞬時に検索。始発・最終便も簡単検索。日本語・英語対応。">
+    <meta property="og:site_name" content="Mocca Group - 加計呂麻島観光ガイド">
+    <meta property="og:locale" content="ja_JP">
+    <meta property="og:locale:alternate" content="en_US">
+
+    <!-- Twitter Card Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="奄美空港→加計呂麻島 乗り換え案内｜バス・フェリー時刻表検索">
+    <meta name="twitter:description" content="奄美空港から加計呂麻島まで、バス・フェリーの最適な乗り換えルートを瞬時に検索。始発・最終便も簡単検索。">
+
+    <!-- Language Alternatives -->
+    <link rel="alternate" hreflang="ja" href="https://kakeromamocca.com/transit/">
+    <link rel="alternate" hreflang="en" href="https://kakeromamocca.com/transit/">
+    <link rel="alternate" hreflang="x-default" href="https://kakeromamocca.com/transit/">
+
+    <!-- Structured Data (JSON-LD) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebApplication",
+      "name": "奄美大島⇔加計呂麻島 乗り換え案内",
+      "alternateName": "Amami-Kakeroma Transit Guide",
+      "url": "https://kakeromamocca.com/transit/",
+      "description": "奄美空港から加計呂麻島までのバス・フェリー乗り換え検索システム。リアルタイムで最適ルートを表示。",
+      "applicationCategory": "TravelApplication",
+      "operatingSystem": "Web Browser",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "JPY"
+      },
+      "inLanguage": ["ja", "en"],
+      "featureList": [
+        "リアルタイム経路検索",
+        "始発・最終便検索",
+        "多言語対応（日本語・英語）",
+        "しまバス1日乗車券情報",
+        "往路・復路両対応"
+      ],
+      "about": {
+        "@type": "Place",
+        "name": "加計呂麻島",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "瀬戸内町",
+          "addressRegion": "鹿児島県",
+          "addressCountry": "JP"
+        }
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Mocca Group",
+        "url": "https://kakeromamocca.com"
+      }
+    }
+    </script>
+
+    <!-- 背景画像の事前読み込み -->
+    <link rel="preload" href="img/top.jpg" as="image">
+
+    <link rel="stylesheet" href="transit.css?v=2025011210">
+    <style>
+        /* 広告スタイル */
+        .ad-container {
+            background: #D946A6;
+            border: 3px solid #C026D3;
+            border-radius: 8px;
+            padding: 20px;
+            text-align: center;
+            margin: 20px 0;
+            min-height: 100px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            color: white;
+        }
+        .ad-label {
+            font-size: 0.85rem;
+            color: white;
+            margin-bottom: 8px;
+            text-transform: uppercase;
+            font-weight: 700;
+            letter-spacing: 1px;
+        }
+        .ad-size {
+            font-size: 1rem;
+            font-weight: 600;
+            color: white;
+        }
+        .ad-banner {
+            min-height: 90px;
+        }
+        .ad-rectangle {
+            min-height: 250px;
+        }
+
+        /* フローティングバナー */
+        .floating-banner {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            width: 300px;
+            background: linear-gradient(135deg, #70ADC8 0%, #5A8FA8 100%);
+            border-radius: 12px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+            z-index: 1000;
+            animation: slideIn 0.5s ease-out;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .floating-banner:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 6px 25px rgba(0, 0, 0, 0.3);
+        }
+
+        .floating-banner.hidden {
+            display: none;
+        }
+
+        .floating-banner-close {
+            position: absolute;
+            top: 8px;
+            right: 8px;
+            background: rgba(255, 255, 255, 0.2);
+            border: none;
+            color: white;
+            width: 28px;
+            height: 28px;
+            border-radius: 50%;
+            font-size: 20px;
+            line-height: 1;
+            cursor: pointer;
+            transition: background 0.3s;
+            z-index: 1001;
+        }
+
+        .floating-banner-close:hover {
+            background: rgba(255, 255, 255, 0.3);
+        }
+
+        .floating-banner a {
+            display: block;
+            text-decoration: none;
+            color: white;
+            padding: 20px;
+        }
+
+        .floating-banner-content {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .floating-banner-logo {
+            font-size: 1.8rem;
+            font-weight: 700;
+            letter-spacing: 2px;
+            text-align: center;
+            text-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+        }
+
+        .floating-banner-text {
+            display: flex;
+            flex-direction: column;
+            gap: 4px;
+            text-align: center;
+        }
+
+        .floating-banner-text strong {
+            font-size: 1.1rem;
+            font-weight: 600;
+        }
+
+        .floating-banner-text span {
+            font-size: 0.9rem;
+            opacity: 0.95;
+        }
+
+        @keyframes slideIn {
+            from {
+                transform: translateX(400px);
+                opacity: 0;
+            }
+            to {
+                transform: translateX(0);
+                opacity: 1;
+            }
+        }
+
+        /* モバイル対応 */
+        @media (max-width: 480px) {
+            .floating-banner {
+                width: calc(100% - 40px);
+                right: 20px;
+                bottom: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header-nav">
+            <a href="https://kakeromamocca.com/" class="nav-btn home-btn">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M3 9L12 2L21 9V20C21 20.5304 20.7893 21.0391 20.4142 21.4142C20.0391 21.7893 19.5304 22 19 22H5C4.46957 22 3.96086 21.7893 3.58579 21.4142C3.21071 21.0391 3 20.5304 3 20V9Z" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    <path d="M9 22V12H15V22" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                <span id="home-btn-text">ホーム</span>
+            </a>
+            <button id="lang-toggle" class="nav-btn lang-btn">English</button>
+        </div>
+        <header>
+            <h1 id="app-title">奄美空港→加計呂麻島 乗り換え案内<br>バス・フェリー時刻表検索</h1>
+            <p id="app-subtitle" class="subtitle">空港・港から加計呂麻島各地への最適ルート検索<br>始発・最終便も簡単検索</p>
+        </header>
+
+        <!-- 広告枠1: ヘッダー直下 -->
+        <div class="ad-container ad-banner" style="margin: 0;">
+            <div class="ad-label">Advertisement</div>
+            <div class="ad-size">横長バナー広告 (728×90 または 320×100)</div>
+        </div>
+
+        <main>
+            <!-- 出発地・目的地選択 -->
+            <div class="location-selection-wrapper">
+                <!-- 出発地選択 -->
+                <section class="input-section">
+                    <label id="departure-label" class="section-label">出発地</label>
+                    <div class="autocomplete-wrapper">
+                        <input
+                            type="text"
+                            id="departure-input"
+                            class="input-autocomplete"
+                            placeholder="出発地を入力または選択..."
+                            autocomplete="off"
+                        >
+                        <button type="button" class="clear-btn hidden" id="clear-departure" aria-label="クリア">×</button>
+                        <div id="departure-suggestions" class="suggestions-list hidden"></div>
+                    </div>
+                </section>
+
+                <!-- 入れ替えボタン -->
+                <button type="button" class="swap-btn" id="swap-locations" aria-label="出発地と目的地を入れ替え">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M7 16L7 4M7 4L4 7M7 4L10 7" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        <path d="M17 8L17 20M17 20L20 17M17 20L14 17" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </button>
+
+                <!-- 目的地選択 -->
+            <section class="input-section">
+                <label id="destination-label" class="section-label">目的地</label>
+                <div class="autocomplete-wrapper">
+                    <input
+                        type="text"
+                        id="destination-input"
+                        class="input-autocomplete"
+                        placeholder="目的地を入力または選択..."
+                        autocomplete="off"
+                    >
+                    <button type="button" class="clear-btn hidden" id="clear-destination" aria-label="クリア">×</button>
+                    <div id="destination-suggestions" class="suggestions-list hidden"></div>
+                </div>
+            </section>
+            </div>
+
+            <!-- 時刻設定 -->
+            <section class="input-section">
+                <label id="time-label" class="section-label">時刻設定</label>
+                <div class="time-setting">
+                    <div class="radio-group-layout">
+                        <div class="radio-group-main">
+                            <label class="radio-label">
+                                <input type="radio" name="time-mode" value="now" checked>
+                                <span id="text-use-current">現在時刻から検索</span>
+                            </label>
+                            <label class="radio-label">
+                                <input type="radio" name="time-mode" value="specify">
+                                <span id="text-specify-time">時刻を指定</span>
+                            </label>
+                        </div>
+                        <div class="radio-group-first-last">
+                            <label class="radio-label">
+                                <input type="radio" name="time-mode" value="first">
+                                <span id="text-first">始発</span>
+                            </label>
+                            <label class="radio-label">
+                                <input type="radio" name="time-mode" value="last">
+                                <span id="text-last">最終</span>
+                            </label>
+                        </div>
+                    </div>
+                    <input type="time" id="time-input" class="time-input" disabled>
+                </div>
+            </section>
+
+            <!-- 検索ボタン -->
+            <button id="search-btn" class="search-btn">
+                <span id="text-search">ルートを検索</span>
+            </button>
+
+            <!-- 検索結果 -->
+            <section id="results-section" class="results-section hidden">
+                <h2 id="results-title" class="results-title">検索結果</h2>
+                <div id="results-container" class="results-container">
+                    <!-- 検索結果がここに表示されます -->
+                </div>
+            </section>
+
+            <!-- 注意事項 -->
+            <section class="notes-section">
+                <h3 id="notes-title" class="notes-title">注意事項</h3>
+                <ul class="notes-list">
+                    <li id="note-1">時刻は平日ダイヤです。休日は異なる場合があります。</li>
+                    <li id="note-2">天候により運行が変更される場合があります。</li>
+                    <li id="note-3">乗り換え時間は最小5分を想定しています。</li>
+                    <li id="note-4" class="ferry-status-note">
+                        <strong id="ferry-status-label">フェリーのリアルタイム運行状況：</strong>
+                        <a href="https://x.com/st_liner_info" target="_blank" rel="noopener" class="ferry-status-link" id="ferry-status-link">
+                            瀬戸内町営定期船運航情報 (@st_liner_info)
+                        </a>
+                        <span id="ferry-status-suffix">で最新情報をご確認ください</span>
+                    </li>
+                </ul>
+            </section>
+
+            <!-- しまバスフリーパス案内 -->
+            <section class="bus-pass-section">
+                <h3 id="bus-pass-title" class="section-title-accent">💰 お得なしまバス1日フリーパス</h3>
+                <p class="bus-pass-intro" id="bus-pass-intro">しまバスを利用する方は、<strong>バスもり！アプリ</strong>で1日フリーパスを購入するとお得に乗車できます。</p>
+
+                <div class="app-download">
+                    <h4 id="app-download-title">アプリをダウンロード</h4>
+                    <div class="download-buttons">
+                        <a href="https://itunes.apple.com/jp/app/basumori!konsheruju-basuno/id1093365461?l=ja&ls=1&mt=8" target="_blank" rel="noopener">
+                            <img src="img/download_Appstore.png" alt="App Store からダウンロード">
+                        </a>
+                        <a href="https://play.google.com/store/apps/details?id=jp.wellnet.busmori.concierge" target="_blank" rel="noopener">
+                            <img src="img/download_googleplay.png" alt="Google Play で手に入れよう">
+                        </a>
+                    </div>
+                    <p class="advance-notice" id="advance-notice">⚠️ <strong>事前にアカウント登録と購入がおすすめ</strong><br>購入後、チケットの反映に少し時間がかかる場合があります。</p>
+                </div>
+
+                <div class="usage-guide">
+                    <h4 id="usage-guide-title">📱 使い方</h4>
+                    <details class="guide-details">
+                        <summary id="show-details">詳しい手順を見る</summary>
+                        <ol class="guide-steps" id="guide-steps">
+                            <li>
+                                <strong id="step-1-title">アプリをダウンロードしてアカウント作成</strong>
+                                <p class="step-note" id="step-1-note">帰りも使用するならアカウント登録しておくと便利です</p>
+                                <img src="img/IMG_1732.jpg" alt="アカウント作成画面" class="guide-image">
+                            </li>
+                            <li>
+                                <strong id="step-2-title">赤色の「定期券・フリーパス」をタップ</strong>
+                                <img src="img/IMG_2087.jpg" alt="トップ画面" class="guide-image">
+                            </li>
+                            <li>
+                                <strong id="step-3-title">エリア選択で以下を選択</strong>
+                                <p class="step-note" id="step-3-note">アプリ内は日本語表記なので、画像の通りに以下を選択してください</p>
+                                <ul class="selection-list" id="selection-list">
+                                    <li id="step-3-1">都道府県：<strong>鹿児島県</strong></li>
+                                    <li id="step-3-2">会社：<strong>しまバス</strong><span id="step-3-2-note">（定期券を間違って選択しないように）</span></li>
+                                    <li id="step-3-3">路線：<strong>しまバス路線バス乗り放題券</strong></li>
+                                    <li id="step-3-4">系統：<strong>しまバス線全線</strong></li>
+                                    <li id="step-3-5">券種：<strong>人数を選択</strong></li>
+                                    <li id="step-3-6"><span id="step-3-6-prefix">利用期間：</span><span id="step-3-6-text">奄美大島に3日以内に戻らなければ</span><strong id="step-3-6-day">1日</strong><span id="step-3-6-suffix">を選択</span></li>
+                                    <li id="step-3-7">乗)停留所/駅：<strong>全しまバス停留所</strong></li>
+                                    <li id="step-3-8">降)停留所/駅：<strong>全しまバス停留所</strong></li>
+                                </ul>
+                                <img src="img/IMG_2088.jpg" alt="エリア選択画面" class="guide-image">
+                            </li>
+                            <li>
+                                <strong id="step-4-title">同意する</strong>
+                                <img src="img/IMG_2089.jpg" alt="同意画面" class="guide-image">
+                            </li>
+                            <li>
+                                <strong id="step-5-title">開始日と年齢を入力</strong>
+                                <img src="img/IMG_2090.jpg" alt="日付入力画面" class="guide-image">
+                            </li>
+                            <li>
+                                <strong id="step-6-title">予約内容に間違いがなければ決済方法を選択</strong>
+                                <img src="img/IMG_2091.jpg" alt="決済画面" class="guide-image">
+                            </li>
+                            <li>
+                                <strong id="step-7-title">使用するときは下の「チケット」をタップ</strong>
+                                <p class="step-note" id="step-7-note">降車時に運転手さんに画面を見せてください</p>
+                                <img src="img/IMG_2087.jpg" alt="チケット画面" class="guide-image">
+                            </li>
+                        </ol>
+                    </details>
+                </div>
+            </section>
+
+            <!-- JAL MaaS購入案内 -->
+            <section class="jal-maas-section">
+                <h3 id="jal-maas-title" class="section-title-accent">✈️ JAL MaaSでチケット購入・マイルを貯める</h3>
+                <div class="jal-maas-content">
+                    <div class="jal-maas-logo">
+                        <img src="img/JALmaas.png" alt="JAL MaaS" class="jal-logo">
+                    </div>
+                    <p class="jal-maas-intro" id="jal-maas-intro">
+                        <strong>JALマイレージバンク会員</strong>の方は、<strong>JAL MaaS</strong>でしまバス1日フリーパスを購入すると<strong>JALマイルが貯まります</strong>！
+                    </p>
+                    <div class="miles-info">
+                        <div class="miles-item">
+                            <span class="miles-icon">👨</span>
+                            <span class="miles-text" id="jal-maas-adult-miles">大人1名につき <strong>20マイル</strong></span>
+                        </div>
+                        <div class="miles-item">
+                            <span class="miles-icon">👶</span>
+                            <span class="miles-text" id="jal-maas-child-miles">子ども1名につき <strong>10マイル</strong></span>
+                        </div>
+                    </div>
+                    <div class="jal-purchase-btn-wrapper">
+                        <a href="https://cs.jm-ticket.jp/tabs/home/merchandises/select-ticket?agency-id=2000020468355&item=oneday_passenger_ticket&affiliate-id=JAL"
+                           target="_blank"
+                           rel="noopener"
+                           class="jal-purchase-btn"
+                           id="jal-maas-purchase-btn">
+                            JAL MaaSでチケットを購入
+                        </a>
+                    </div>
+                    <div class="jal-usage-guide">
+                        <p class="jal-guide-text" id="jal-maas-guide">
+                            <strong>購入方法：</strong>JAL MaaS TOP → 「チケットの予約・購入」→ 鹿児島県 → しまバス を選択
+                        </p>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- 広告枠5: フッター直前 -->
+        <div class="ad-container ad-banner">
+            <div class="ad-label">Advertisement</div>
+            <div class="ad-size">横長バナー広告 (728×90 または 970×90)</div>
+        </div>
+
+        <footer>
+            <p>&copy; <span id="footer-year">2025</span> <a href="https://kakeromamocca.com/" class="footer-link">Mocca Group</a> | <span id="footer-text">奄美大島⇔加計呂麻島 乗り換え案内</span></p>
+        </footer>
+    </div>
+
+    <!-- フローティングバナー: BANSHIRO -->
+    <div id="floating-banner" class="floating-banner">
+        <button class="floating-banner-close" aria-label="閉じる">&times;</button>
+        <a href="https://kakeromamocca.com/cottage/" target="_blank" rel="noopener">
+            <div class="floating-banner-content">
+                <div class="floating-banner-logo">BANSHIRO</div>
+                <div class="floating-banner-text">
+                    <strong>加計呂麻島の宿</strong>
+                    <span>詳しく見る →</span>
+                </div>
+            </div>
+        </a>
+    </div>
+
+    <script src="transit.js?v=2025011210"></script>
+    <script src="floating-banner.js"></script>
+</body>
+</html>

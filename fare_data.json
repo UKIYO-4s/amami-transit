@@ -1,0 +1,82 @@
+{
+  "shimabus": {
+    "amami_airport_to_shimabus_hq": {
+      "adult": 1100,
+      "child": 550
+    },
+    "shimabus_hq_to_setouchi_uminoeki": {
+      "adult": 1400,
+      "child": 700
+    },
+    "shimabus_hq_to_koniya_port": {
+      "adult": 1400,
+      "child": 700
+    },
+    "day_pass": {
+      "adult": 2400,
+      "child": 1200,
+      "name_ja": "しまバス1日フリーパス",
+      "name_en": "Shima Bus Day Pass"
+    }
+  },
+  "ferry_kakeroma": {
+    "koniya_to_sesou": {
+      "adult_oneway": 360,
+      "child_oneway": 180,
+      "adult_roundtrip": 690,
+      "child_roundtrip": 345,
+      "name_ja": "フェリーかけろま",
+      "name_en": "Ferry Kakeroma"
+    },
+    "koniya_to_ikuma": {
+      "adult_oneway": 360,
+      "child_oneway": 180,
+      "adult_roundtrip": 690,
+      "child_roundtrip": 345,
+      "name_ja": "フェリーかけろま",
+      "name_en": "Ferry Kakeroma"
+    }
+  },
+  "minami_maru": {
+    "koniya_to_sesou": {
+      "adult": 400,
+      "child": 300,
+      "name_ja": "海上タクシーみなみ丸",
+      "name_en": "Sea Taxi Minami Maru"
+    }
+  },
+  "kakeroma_bus": {
+    "sesou_to_nishiamuro": {
+      "adult": 250,
+      "child": 130
+    },
+    "sesou_to_saneku": {
+      "adult": 700,
+      "child": 350
+    },
+    "sesou_to_akitoku_via_oshikaku": {
+      "adult": 480,
+      "child": 240
+    },
+    "sesou_to_ikuma_via_akitoku": {
+      "adult": 790,
+      "child": 400
+    },
+    "sesou_to_atachi": {
+      "adult": 520,
+      "child": 260
+    },
+    "ikuma_to_honikuma": {
+      "adult": 110,
+      "child": 60
+    },
+    "ikuma_to_tokuhama": {
+      "adult": 560,
+      "child": 280
+    },
+    "contact_required": {
+      "message_ja": "料金についてはせとうち海の駅またはしまバスにお問い合わせください",
+      "message_en": "Please contact Setouchi Uminoeki or Shima Bus for fare information"
+    }
+  }
+}

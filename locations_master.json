@@ -1,0 +1,237 @@
+{
+  "amami_airport": {
+    "ja": "奄美空港",
+    "en": "Amami Airport",
+    "area": "amami",
+    "type": "airport"
+  },
+  "shimabus_hq": {
+    "ja": "しまバス本社前",
+    "en": "Shima Bus Headquarters",
+    "area": "amami",
+    "type": "bus_stop"
+  },
+  "setouchi_uminoeki": {
+    "ja": "せとうち海の駅",
+    "en": "Setouchi Uminoeki",
+    "area": "amami",
+    "type": "port"
+  },
+  "koniya_port": {
+    "ja": "古仁屋港前（ファミマ前）",
+    "en": "Koniya Port (FamilyMart)",
+    "area": "amami",
+    "type": "port"
+  },
+  "amami_park": {
+    "ja": "奄美パーク",
+    "en": "Amami Park",
+    "area": "amami",
+    "type": "bus_stop"
+  },
+  "tatsugou": {
+    "ja": "龍郷町役場前",
+    "en": "Tatsugou Town Hall",
+    "area": "amami",
+    "type": "bus_stop"
+  },
+  "big2": {
+    "ja": "ビッグⅡ前",
+    "en": "Big II",
+    "area": "amami",
+    "type": "bus_stop"
+  },
+  "mangrove": {
+    "ja": "マングローブパーク",
+    "en": "Mangrove Park",
+    "area": "amami",
+    "type": "bus_stop"
+  },
+  "sesou": {
+    "ja": "瀬相",
+    "en": "Sesou",
+    "area": "kakeroma",
+    "type": "port"
+  },
+  "ikuma": {
+    "ja": "生間",
+    "en": "Ikenma",
+    "area": "kakeroma",
+    "type": "port"
+  },
+  "nishiamuro": {
+    "ja": "お食事処もっか",
+    "en": "Holiday Cottage BANSHIRO",
+    "original": "Nishiamuro",
+    "area": "kakeroma",
+    "type": "village"
+  },
+  "tawara": {
+    "ja": "俵",
+    "en": "Hyou",
+    "area": "kakeroma",
+    "type": "village"
+  },
+  "miura": {
+    "ja": "三浦",
+    "en": "Miura",
+    "area": "kakeroma",
+    "type": "village"
+  },
+  "takena": {
+    "ja": "武名",
+    "en": "Takena",
+    "area": "kakeroma",
+    "type": "village"
+  },
+  "kiji": {
+    "ja": "木慈",
+    "en": "Kiji",
+    "area": "kakeroma",
+    "type": "village"
+  },
+  "sedake": {
+    "ja": "瀬武",
+    "en": "Setake",
+    "area": "kakeroma",
+    "type": "village"
+  },
+  "satsukawa": {
+    "ja": "薩川",
+    "en": "Satsukawa",
+    "area": "kakeroma",
+    "type": "village"
+  },
+  "shiba": {
+    "ja": "芝",
+    "en": "Shiba",
+    "area": "kakeroma",
+    "type": "village"
+  },
+  "saneku": {
+    "ja": "実久",
+    "en": "Saneku",
+    "area": "kakeroma",
+    "type": "village"
+  },
+  "osai": {
+    "ja": "於斉",
+    "en": "Osai",
+    "area": "kakeroma",
+    "type": "village"
+  },
+  "ikomo": {
+    "ja": "伊子茂",
+    "en": "Ikomo",
+    "area": "kakeroma",
+    "type": "village"
+  },
+  "kedomi": {
+    "ja": "花富",
+    "en": "Kedomi",
+    "area": "kakeroma",
+    "type": "village"
+  },
+  "seri": {
+    "ja": "勢里",
+    "en": "Seri",
+    "area": "kakeroma",
+    "type": "village"
+  },
+  "sachiyuki": {
+    "ja": "佐知克",
+    "en": "Sachiyuki",
+    "area": "kakeroma",
+    "type": "village"
+  },
+  "akitoku": {
+    "ja": "秋徳",
+    "en": "Akitoku",
+    "area": "kakeroma",
+    "type": "village"
+  },
+  "nomiyama": {
+    "ja": "野見山",
+    "en": "Nomiyama",
+    "area": "kakeroma",
+    "type": "village"
+  },
+  "shodon": {
+    "ja": "諸鈍",
+    "en": "Shodon",
+    "area": "kakeroma",
+    "type": "village"
+  },
+  "nominoura": {
+    "ja": "呑之浦",
+    "en": "Nominoura",
+    "area": "kakeroma",
+    "type": "village"
+  },
+  "oshikaku": {
+    "ja": "押角",
+    "en": "Oshikaku",
+    "area": "kakeroma",
+    "type": "village"
+  },
+  "kachiyuki": {
+    "ja": "勝能",
+    "en": "Kachiyuki",
+    "area": "kakeroma",
+    "type": "village"
+  },
+  "surihama": {
+    "ja": "スリ浜",
+    "en": "Surihama",
+    "area": "kakeroma",
+    "type": "village"
+  },
+  "shokazu": {
+    "ja": "諸数",
+    "en": "Shokazu",
+    "area": "kakeroma",
+    "type": "village"
+  },
+  "kanyuu": {
+    "ja": "嘉入",
+    "en": "Kanyuu",
+    "area": "kakeroma",
+    "type": "village"
+  },
+  "sukomo": {
+    "ja": "須子茂",
+    "en": "Sukomo",
+    "area": "kakeroma",
+    "type": "village"
+  },
+  "atachi": {
+    "ja": "阿多地",
+    "en": "Adachi",
+    "area": "kakeroma",
+    "type": "village"
+  },
+  "honikuma": {
+    "ja": "本生間",
+    "en": "Hon-ikenma",
+    "area": "kakeroma",
+    "type": "village"
+  },
+  "toren": {
+    "ja": "渡連",
+    "en": "Doren",
+    "area": "kakeroma",
+    "type": "village"
+  },
+  "ankyaba": {
+    "ja": "安脚場",
+    "en": "Ankyaba",
+    "area": "kakeroma",
+    "type": "village"
+  },
+  "tokuhama": {
+    "ja": "徳浜",
+    "en": "Tokuhama",
+    "area": "kakeroma",
+    "type": "village"
+  }
+}

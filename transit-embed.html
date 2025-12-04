@@ -1,0 +1,307 @@
+<!-- WordPress埋め込み用コード -->
+<!--
+使用方法:
+1. WordPressの固定ページを作成
+2. 「カスタムHTML」ブロックを追加
+3. このファイルの内容をコピー＆ペースト
+-->
+
+<!-- CSSの読み込み -->
+<link rel="stylesheet" href="https://kakeromamocca.com/transit/transit.css?v=2025011535">
+
+<!-- メインコンテンツ -->
+<div class="transit-app-container">
+    <div class="container">
+        <div class="header-nav">
+            <a href="https://kakeromamocca.com/" class="nav-btn home-btn">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M3 9L12 2L21 9V20C21 20.5304 20.7893 21.0391 20.4142 21.4142C20.0391 21.7893 19.5304 22 19 22H5C4.46957 22 3.96086 21.7893 3.58579 21.4142C3.21071 21.0391 3 20.5304 3 20V9Z" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    <path d="M9 22V12H15V22" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                <span id="home-btn-text">ホーム</span>
+            </a>
+            <button id="lang-toggle" class="nav-btn lang-btn">English</button>
+        </div>
+        <header>
+            <h1 id="app-title">奄美空港→加計呂麻島 乗り換え案内<br>バス・フェリー時刻表検索</h1>
+            <p id="app-subtitle" class="subtitle">空港・港から加計呂麻島各地への最適ルート検索<br>始発・最終便も簡単検索</p>
+        </header>
+
+        <main>
+            <!-- 出発地・目的地選択 -->
+            <div class="location-selection-wrapper">
+                <!-- 出発地選択 -->
+                <section class="input-section">
+                    <label id="departure-label" class="section-label">出発地</label>
+                    <div class="autocomplete-wrapper">
+                        <input
+                            type="text"
+                            id="departure-input"
+                            class="input-autocomplete"
+                            placeholder="出発地を入力または選択..."
+                            autocomplete="off"
+                        >
+                        <button type="button" class="clear-btn hidden" id="clear-departure" aria-label="クリア">×</button>
+                        <div id="departure-suggestions" class="suggestions-list hidden"></div>
+                    </div>
+                </section>
+
+                <!-- 入れ替えボタン -->
+                <button type="button" class="swap-btn" id="swap-locations" aria-label="出発地と目的地を入れ替え">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M7 16L7 4M7 4L4 7M7 4L10 7" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        <path d="M17 8L17 20M17 20L20 17M17 20L14 17" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </button>
+
+                <!-- 目的地選択 -->
+            <section class="input-section">
+                <label id="destination-label" class="section-label">目的地</label>
+                <div class="autocomplete-wrapper">
+                    <input
+                        type="text"
+                        id="destination-input"
+                        class="input-autocomplete"
+                        placeholder="目的地を入力または選択..."
+                        autocomplete="off"
+                    >
+                    <button type="button" class="clear-btn hidden" id="clear-destination" aria-label="クリア">×</button>
+                    <div id="destination-suggestions" class="suggestions-list hidden"></div>
+                </div>
+            </section>
+            </div>
+
+            <!-- 検索カード -->
+            <div class="search-card">
+                <!-- 時刻設定表示エリア -->
+                <div class="time-display-area">
+                    <button id="time-settings-btn" class="time-settings-btn">
+                        <span id="search-btn-time" class="time-mode-label">現在時刻</span>
+                        <span id="time-settings-detail" class="time-settings-detail">出発</span>
+                    </button>
+                </div>
+
+                <!-- 検索ボタン（大きな円形） -->
+                <div class="search-btn-container">
+                    <button id="search-btn" class="search-btn-circle">
+                        <span class="search-btn-text">GO!</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- 時刻設定モーダル（ピッカー形式） -->
+            <div id="time-modal" class="time-modal hidden">
+                <div class="modal-overlay" id="modal-overlay"></div>
+                <div class="modal-content-picker">
+                    <div class="modal-header-picker">
+                        <button class="modal-close-picker" id="modal-close" aria-label="閉じる">×</button>
+                    </div>
+
+                    <!-- タブ切り替え -->
+                    <div class="picker-tabs">
+                        <button class="picker-tab active" data-tab="departure" id="tab-departure">
+                            <span id="tab-departure-text">出発</span>
+                        </button>
+                        <button class="picker-tab" data-tab="arrival" id="tab-arrival">
+                            <span id="tab-arrival-text">到着</span>
+                        </button>
+                        <button class="picker-tab" data-tab="first" id="tab-first">
+                            <span id="tab-first-text">始発</span>
+                        </button>
+                        <button class="picker-tab" data-tab="last" id="tab-last">
+                            <span id="tab-last-text">終電</span>
+                        </button>
+                    </div>
+
+                    <!-- ピッカーコンテンツ -->
+                    <div class="picker-content" id="picker-content">
+                        <!-- 3列のドラム式ピッカー -->
+                        <div class="drum-picker-container">
+                            <!-- 中央ハイライトバー -->
+                            <div class="picker-highlight-bar"></div>
+
+                            <!-- 日付列 -->
+                            <div class="drum-column">
+                                <div class="drum-scroll" id="drum-date">
+                                    <!-- JavaScriptで動的生成 -->
+                                </div>
+                            </div>
+
+                            <!-- 時間列 -->
+                            <div class="drum-column">
+                                <div class="drum-scroll" id="drum-hour">
+                                    <!-- JavaScriptで動的生成 -->
+                                </div>
+                            </div>
+
+                            <!-- 分列 -->
+                            <div class="drum-column">
+                                <div class="drum-scroll" id="drum-minute">
+                                    <!-- JavaScriptで動的生成 -->
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 設定ボタン -->
+                    <div class="modal-footer-picker">
+                        <button id="modal-apply-btn" class="modal-apply-btn-picker">
+                            <span id="modal-apply-text">設定する</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 検索結果 -->
+            <section id="results-section" class="results-section hidden">
+                <h2 id="results-title" class="results-title">検索結果</h2>
+                <div id="results-container" class="results-container">
+                    <!-- 検索結果がここに表示されます -->
+                </div>
+            </section>
+
+            <!-- 注意事項 -->
+            <section class="notes-section">
+                <h3 id="notes-title" class="notes-title">注意事項</h3>
+                <ul class="notes-list">
+                    <li id="note-1">時刻は平日ダイヤです。休日は異なる場合があります。</li>
+                    <li id="note-2">天候により運行が変更される場合があります。</li>
+                    <li id="note-3">乗り換え時間は最小5分を想定しています。</li>
+                    <li id="note-4" class="ferry-status-note">
+                        <strong id="ferry-status-label">フェリーのリアルタイム運行状況：</strong>
+                        <a href="https://x.com/st_liner_info" target="_blank" rel="noopener" class="ferry-status-link" id="ferry-status-link">
+                            瀬戸内町営定期船運航情報 (@st_liner_info)
+                        </a>
+                        <span id="ferry-status-suffix">で最新情報をご確認ください</span>
+                    </li>
+                </ul>
+            </section>
+
+            <!-- しまバスフリーパス案内 -->
+            <section class="bus-pass-section">
+                <h3 id="bus-pass-title" class="section-title-accent">💰 お得なしまバス1日フリーパス</h3>
+                <p class="bus-pass-intro" id="bus-pass-intro">しまバスを利用する方は、<strong>バスもり！アプリ</strong>で1日フリーパスを購入するとお得に乗車できます。</p>
+
+                <div class="app-download">
+                    <h4 id="app-download-title">アプリをダウンロード</h4>
+                    <div class="download-buttons">
+                        <a href="https://itunes.apple.com/jp/app/basumori!konsheruju-basuno/id1093365461?l=ja&ls=1&mt=8" target="_blank" rel="noopener">
+                            <img src="https://kakeromamocca.com/transit/img/download_Appstore.png" alt="App Store からダウンロード">
+                        </a>
+                        <a href="https://play.google.com/store/apps/details?id=jp.wellnet.busmori.concierge" target="_blank" rel="noopener">
+                            <img src="https://kakeromamocca.com/transit/img/download_googleplay.png" alt="Google Play で手に入れよう">
+                        </a>
+                    </div>
+                    <p class="advance-notice" id="advance-notice">⚠️ <strong>事前にアカウント登録と購入がおすすめ</strong><br>購入後、チケットの反映に少し時間がかかる場合があります。</p>
+                </div>
+
+                <div class="usage-guide">
+                    <h4 id="usage-guide-title">📱 使い方</h4>
+                    <details class="guide-details">
+                        <summary id="show-details">詳しい手順を見る</summary>
+                        <ol class="guide-steps" id="guide-steps">
+                            <li>
+                                <strong id="step-1-title">アプリをダウンロードしてアカウント作成</strong>
+                                <p class="step-note" id="step-1-note">帰りも使用するならアカウント登録しておくと便利です</p>
+                                <img src="https://kakeromamocca.com/transit/img/IMG_1732.jpg" alt="アカウント作成画面" class="guide-image">
+                            </li>
+                            <li>
+                                <strong id="step-2-title">赤色の「定期券・フリーパス」をタップ</strong>
+                                <img src="https://kakeromamocca.com/transit/img/IMG_2087.jpg" alt="トップ画面" class="guide-image">
+                            </li>
+                            <li>
+                                <strong id="step-3-title">エリア選択で以下を選択</strong>
+                                <p class="step-note" id="step-3-note">アプリ内は日本語表記なので、画像の通りに以下を選択してください</p>
+                                <ul class="selection-list" id="selection-list">
+                                    <li id="step-3-1">都道府県：<strong>鹿児島県</strong></li>
+                                    <li id="step-3-2">会社：<strong>しまバス</strong><span id="step-3-2-note">（定期券を間違って選択しないように）</span></li>
+                                    <li id="step-3-3">路線：<strong>しまバス路線バス乗り放題券</strong></li>
+                                    <li id="step-3-4">系統：<strong>しまバス線全線</strong></li>
+                                    <li id="step-3-5">券種：<strong>人数を選択</strong></li>
+                                    <li id="step-3-6"><span id="step-3-6-prefix">利用期間：</span><span id="step-3-6-text">奄美大島に3日以内に戻らなければ</span><strong id="step-3-6-day">1日</strong><span id="step-3-6-suffix">を選択</span></li>
+                                    <li id="step-3-7">乗)停留所/駅：<strong>全しまバス停留所</strong></li>
+                                    <li id="step-3-8">降)停留所/駅：<strong>全しまバス停留所</strong></li>
+                                </ul>
+                                <img src="https://kakeromamocca.com/transit/img/IMG_2088.jpg" alt="エリア選択画面" class="guide-image">
+                            </li>
+                            <li>
+                                <strong id="step-4-title">同意する</strong>
+                                <img src="https://kakeromamocca.com/transit/img/IMG_2089.jpg" alt="同意画面" class="guide-image">
+                            </li>
+                            <li>
+                                <strong id="step-5-title">開始日と年齢を入力</strong>
+                                <img src="https://kakeromamocca.com/transit/img/IMG_2090.jpg" alt="日付入力画面" class="guide-image">
+                            </li>
+                            <li>
+                                <strong id="step-6-title">予約内容に間違いがなければ決済方法を選択</strong>
+                                <img src="https://kakeromamocca.com/transit/img/IMG_2091.jpg" alt="決済画面" class="guide-image">
+                            </li>
+                            <li>
+                                <strong id="step-7-title">使用するときは下の「チケット」をタップ</strong>
+                                <p class="step-note" id="step-7-note">降車時に運転手さんに画面を見せてください</p>
+                                <img src="https://kakeromamocca.com/transit/img/IMG_2087.jpg" alt="チケット画面" class="guide-image">
+                            </li>
+                        </ol>
+                    </details>
+                </div>
+            </section>
+
+            <!-- JAL MaaS購入案内 -->
+            <section class="jal-maas-section">
+                <h3 id="jal-maas-title" class="section-title-accent">✈️ JAL MaaSでチケット購入・マイルを貯める</h3>
+                <div class="jal-maas-content">
+                    <div class="jal-maas-logo">
+                        <img src="https://kakeromamocca.com/transit/img/JALmaas.png" alt="JAL MaaS" class="jal-logo">
+                    </div>
+                    <p class="jal-maas-intro" id="jal-maas-intro">
+                        <strong>JALマイレージバンク会員</strong>の方は、<strong>JAL MaaS</strong>でしまバス1日フリーパスを購入すると<strong>JALマイルが貯まります</strong>！
+                    </p>
+                    <div class="miles-info">
+                        <div class="miles-item">
+                            <span class="miles-icon">👨</span>
+                            <span class="miles-text" id="jal-maas-adult-miles">大人1名につき <strong>20マイル</strong></span>
+                        </div>
+                        <div class="miles-item">
+                            <span class="miles-icon">👶</span>
+                            <span class="miles-text" id="jal-maas-child-miles">子ども1名につき <strong>10マイル</strong></span>
+                        </div>
+                    </div>
+                    <div class="jal-purchase-btn-wrapper">
+                        <a href="https://cs.jm-ticket.jp/tabs/home/merchandises/select-ticket?agency-id=2000020468355&item=oneday_passenger_ticket&affiliate-id=JAL"
+                           target="_blank"
+                           rel="noopener"
+                           class="jal-purchase-btn"
+                           id="jal-maas-purchase-btn">
+                            JAL MaaSでチケットを購入
+                        </a>
+                    </div>
+                    <div class="jal-usage-guide">
+                        <p class="jal-guide-text" id="jal-maas-guide">
+                            <strong>購入方法：</strong>JAL MaaS TOP → 「チケットの予約・購入」→ 鹿児島県 → しまバス を選択
+                        </p>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <p>&copy; <span id="footer-year">2025</span> <a href="https://kakeromamocca.com/" class="footer-link">Mocca Group</a> | <span id="footer-text">奄美大島⇔加計呂麻島 乗り換え案内</span></p>
+        </footer>
+    </div>
+</div>
+
+<!-- JavaScriptの読み込み -->
+<script src="https://kakeromamocca.com/transit/transit.js?v=2025011535"></script>
+
+<style>
+/* WordPressテーマとの競合を避けるためのスコープ設定 */
+.transit-app-container {
+    all: initial;
+    display: block;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+}
+
+.transit-app-container * {
+    box-sizing: border-box;
+}
+</style>
